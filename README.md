@@ -24,8 +24,7 @@ Self-initiated research project, MSc Business Analytics, University of Edinburgh
 | Options | Implied volatility, 25-delta risk reversal, variance risk premium |
 | Interactions | Cross-area terms, such as gas moves when speculator positions are extreme |
 
-The data files are not included in this repository. The notebooks expect `consolidated_db.csv` in the main folder, and `da_model_dataset.csv` and `eua_front_year.csv` in an `uploads` folder.
-
+The data files are not included in this repository.
 ## Notebooks
 
 Run them in this order.
